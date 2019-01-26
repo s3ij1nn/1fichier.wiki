@@ -16,7 +16,17 @@ API https://1fichier.com/api.html
   - rename [TODO]
 
 # Known issue
-If you list the files with "\\" in file names, NULL is returned depending on the relationship of php (json_encode).
+- If you list the files with "\\" in file names, NULL is returned depending on the relationship of php (json_encode).
+- fichier::download() 
+Once you make a request, you will not be able to make requests from another IP address for a while.
+```
+download("https://1fichier.com/?dkslakjflasf");
+=> [
+     "message" => "Only 1 location allowed at a time #887",
+     "status" => "KO",
+   ]
+```
+
 
 # function
 
