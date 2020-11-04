@@ -9,7 +9,6 @@ All function need "Premium, Access, CDN" user.
 
 API https://1fichier.com/api.html
 
-- web upload
 - ftp upload
 - file download (direct link generator function is included)
 - Files change attributes
