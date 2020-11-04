@@ -122,3 +122,21 @@ $o->file_rm(['https://1fichier.com/?v**************p','https://1fichier.com/?w**
 
 ```
 $o->file_mv('https://1fichier.com/?v**************p', 114514)
+
+## upload_file
+
+Upload file(web api)
+```
+$o->upload_file('/etc/var/www/html/index.html');
+=> [
+     "links" => [
+       [
+         "whirlpool" => "b01ce2f938401b8e78fa1ee2d927c5d4430d21bf875827222ba92b4490a8b4e3fc6bdd6e97f67cc87076a99e5f46d22a9904001d5c17b68a7a99b1aceae3acfc",
+         "filename" => "composer.json",
+         "download" => "https://1fichier.com/?an66rrs9hw5hwbma8c9a",
+         "size" => "177",
+       ],
+     ],
+     "incoming" => 0,
+   ]
+```
